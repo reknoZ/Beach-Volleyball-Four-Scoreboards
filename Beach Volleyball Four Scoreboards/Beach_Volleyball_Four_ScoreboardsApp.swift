@@ -11,7 +11,7 @@ import SwiftUI
 struct Beach_Volleyball_Four_ScoreboardsApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MatchListView()
         }
     }
 }
